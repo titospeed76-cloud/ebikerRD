@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Capi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 30px 20px;
+}
+
+img {
+    width: 160px;
+    border-radius: 20px;
+    border: 3px solid #222;
+}
+
+h1 {
+    margin: 15px 0 5px;
+}
+
+.alias {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.frase {
+    font-style: italic;
+    margin-bottom: 25px;
+    color: #f1c40f;
+}
+
+.btn {
+    display: block;
+    width: 80%;
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.whatsapp { background: #25D366; }
+.instagram { background: #E1306C; }
+.tiktok { background: #000; border: 1px solid #fff; }
+.contacto { background: #444; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="TU-FOTO-AQUI.jpg" alt="El Capi">
+
+<h1>Mayor CB Jose Gomez</h1>
+<div class="alias">"el capi"</div>
+
+<div class="frase">
+No soy fácil de olvidar… escanéame y atrévete 😉🏍️
+</div>
+
+<a class="btn contacto" href="tel:8299394762">📲 Guardar contacto</a>
+
+<a class="btn whatsapp" href="https://wa.me/18299394762">💬 Escríbeme</a>
+
+<a class="btn instagram" href="https://instagram.com/ebikergomez">📸 Instagram 1</a>
+<a class="btn instagram" href="https://instagram.com/e.biker.rd">📸 Instagram 2</a>
+
+<a class="btn tiktok" href="https://tiktok.com/@titospeed0">🎵 TikTok 1</a>
+<a class="btn tiktok" href="https://tiktok.com/@e.biker.rd">🎵 TikTok 2</a>
+
+</div>
+
+</body>
+</html>
